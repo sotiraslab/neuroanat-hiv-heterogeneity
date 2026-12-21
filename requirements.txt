@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+plotly<7
+kaleido==0.2.1
+scikit-learn
+statsmodels
+pingouin
+ggseg
+nbformat
+scikit-posthocs
+ipykernel
